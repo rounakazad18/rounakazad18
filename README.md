@@ -6,6 +6,20 @@
   <img src="assets/about.svg" width="100%" alt="Building full-stack apps and multi-agent AI systems. IP-SAKTI Sahayak · Contract Risk Review · LibraryOS. Exploring agentic workflows, RAG pipelines, and web apps. Developer building full-stack web applications and AI-powered systems in Python, Java, and JavaScript. My repositories include Django REST and multi-agent RAG backends, Spring Boot and React platforms, and real-time web apps. Right now: refining multi-agent contract review, RAG backends, and full-stack web apps.">
 </p>
 
+<table align="center">
+  <tr>
+    <td width="180" align="center">
+      <img src="profile/avatar.jpg" width="150" alt="Rounak Azad developer avatar">
+    </td>
+    <td align="left">
+      <h3>Rounak Azad</h3>
+      <p><b>Full-Stack Developer</b></p>
+      <p>AI Systems Builder · Agentic AI Developer</p>
+      <p>Building intelligent applications and multi-agent AI systems.</p>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <a href="https://github.com/rounakazad18"><img src="assets/link-1.svg" width="48%" alt="GitHub @rounakazad18"></a>
   <a href="https://portflio-lyart.vercel.app"><img src="assets/link-2.svg" width="48%" alt="Portfolio portflio-lyart.vercel.app"></a>
