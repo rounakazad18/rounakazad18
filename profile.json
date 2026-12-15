@@ -1,0 +1,70 @@
+{
+  "username": "rounakazad18",
+  "name": "Rounak Azad",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Full-Stack Developer",
+    "AI Systems Builder",
+    "Agentic AI Developer"
+  ],
+  "chips": [
+    "@rounakazad18",
+    "20 public repos"
+  ],
+  "headlines": [
+    "Building full-stack apps and multi-agent AI systems.",
+    "IP-SAKTI Sahayak · Contract Risk Review · LibraryOS.",
+    "Exploring agentic workflows, RAG pipelines, and web apps."
+  ],
+  "about": "Developer building full-stack web applications and AI-powered systems in Python, Java, and JavaScript. My repositories include Django REST and multi-agent RAG backends, Spring Boot and React platforms, and real-time web apps.",
+  "now": "refining multi-agent contract review, RAG backends, and full-stack web apps.",
+  "links": [
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@rounakazad18",
+      "url": "https://github.com/rounakazad18"
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "portflio-lyart.vercel.app",
+      "url": "https://portflio-lyart.vercel.app"
+    }
+  ],
+  "work_subtitle": "featured repositories",
+  "projects": [
+    {
+      "repo": "ipshakti",
+      "description": "Multilingual AI knowledge assistant backend for IP and Ayurvedic guidance in Django.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "vendor_contract_risk_system",
+      "description": "Multi-agent contract clause risk review system using Semantic Kernel and RAG.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "LibraryOS---library-management-system",
+      "description": "Full-stack library management platform built with Spring Boot, React, and MySQL.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    }
+  ],
+  "tools": [
+    "py",
+    "django",
+    "postgres",
+    "redis",
+    "java",
+    "spring",
+    "react",
+    "js",
+    "ts",
+    "tailwind",
+    "mysql",
+    "docker"
+  ]
+}
